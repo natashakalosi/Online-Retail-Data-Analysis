@@ -21,6 +21,7 @@ Analysis
 
 
 Key Findings
+
 Total Revenue: £10.64M
 Total Orders: 19,960	
 Customers Average: 4,338
