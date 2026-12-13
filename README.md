@@ -3,14 +3,14 @@
 An end-to-end data analytics project analyzing records from a UK-based online retailer to uncover sales trends, product performance and customer purchasing behavior.
 
 
-##Tools & Skills
+## Tools & Skills
 - PostgreSQL: Data cleaning, validation, transformation and business analysis.
 - SQL: CTEs, window functions, aggregations, CASE statements and views.
 - Power BI: Interactive dashboards, KPI monitoring and data visualization.
 
 
 
-##Analysis
+## Analysis
 - Data Preparation: Handling missing values, duplicates, cancellations and invalid transactions.
 - Sales Analysis: Revenue trends, growth and purchasing patterns.
 - Product Analysis: Product performance and revenue contribution.
@@ -20,12 +20,12 @@ An end-to-end data analytics project analyzing records from a UK-based online re
 
 
 
-##Key Findings
+## Key Findings
 
-Total Revenue: £10.64M
-Total Orders: 19,960	
-Customers Average: 4,338
-Order Value: £533.17
+- Total Revenue: £10.64M
+- Total Orders: 19,960	
+- Customers Average: 4,338
+- Order Value: £533.17
 
 - Revenue peaked in November 2011 at approximately £1.5M.
 - The Netherlands and EIRE were the leading international markets outside the UK.
