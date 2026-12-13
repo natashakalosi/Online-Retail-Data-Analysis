@@ -21,10 +21,10 @@ Analysis
 
 
 Key Findings
-   Total Revenue: £10.64M
-   Total Orders: 19,960	
-   Customers	Average: 4,338
-   Order Value: £533.17
+Total Revenue: £10.64M
+Total Orders: 19,960	
+Customers Average: 4,338
+Order Value: £533.17
 
 - Revenue peaked in November 2011 at approximately £1.5M.
 - The Netherlands and EIRE were the leading international markets outside the UK.
